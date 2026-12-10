@@ -73,9 +73,9 @@ adictivo-anejo-tequila-750ml,Adictivo Anejo Tequila 750ml,Tequila,"tequila, anej
 adictivo-doble-reposado-750ml,Adictivo Doble Reposado 750ml,Tequila,"tequila, reposado",Adictivo Tequila,TRUE,91.88,https://www.liquorstore-online.com/product_images/p_185009.webp,5b6db9d78f587645dac90a7b
 adictivo-repsodao-tequila-1.75l,Adictivo Repsodao Tequila 1.75L,Tequila,tequila,Adictivo Tequila,TRUE,165.49,https://www.liquorstore-online.com/product_images/p_259836.webp,6169d09446715958fdaae694
 adictivo-tequila-extra-anejo-750ml,Adictivo Tequila Extra Anejo 750ml,Tequila,"tequila, extra-anejo",Adictivo Tequila,TRUE,155.49,https://www.liquorstore-online.com/product_images/p_185012.webp,5b6db9d78f587645dac90a84
-alma-del-jaguar-blanco-tequila-750ml,Alma Del Jaguar Blanco Tequila 750ml,Tequila,"tequila, blanco",Alma Del Jaguar,TRUE,68.88,https://www.liquorstore-online.com/product_images/p_230444.webp,64557716f48ccd1d0cd5b01c
+alma-del-jaguar-blanco-tequila-750ml,Alma Del Jaguar Blanco Tequila 750ml,Tequila,"tequila, blanco",Alma,TRUE,68.88,https://www.liquorstore-online.com/product_images/p_230444.webp,64557716f48ccd1d0cd5b01c
 alma-del-jaguar-nocturna-blanco-750ml,Alma Del Jaguar Nocturna Blanco 750ml,Tequila,"tequila, blanco",Alma,TRUE,94.99,https://www.liquorstore-online.com/product_images/p_230440.webp,6679d374f75f6442bbd16499
-alma-del-jaguar-reposado-tequila-750ml,Alma Del Jaguar Reposado Tequila 750ml,Tequila,"tequila, reposado",Alma Del Jaguar,TRUE,86.92,https://www.liquorstore-online.com/product_images/p_230441.webp,6455825d180210136aca4db6
+alma-del-jaguar-reposado-tequila-750ml,Alma Del Jaguar Reposado Tequila 750ml,Tequila,"tequila, reposado",Alma,TRUE,86.92,https://www.liquorstore-online.com/product_images/p_230441.webp,6455825d180210136aca4db6
 alma-del-jaguar-tequila-anejo-750ml,Alma del Jaguar Tequila Anejo 750ml,Tequila,"tequila, anejo",Alma Del Jaguar,TRUE,106.98,https://www.liquorstore-online.com/product_images/p_230438.webp,66b71b2540ad1f53e7b1fb65
 almatitan-anejo-tequila-750ml,Almatitan Anejo Tequila (750ml),Tequila,"tequila, anejo",Addition,TRUE,105.99,https://www.liquorstore-online.com/product_images/p_263740.webp,197568
 almatitan-blanco-tequila-750ml,Almatitan Blanco Tequila (750ml),Tequila,"tequila, blanco",Addition,TRUE,74.89,https://www.liquorstore-online.com/product_images/p_263374.webp,09786
@@ -150,11 +150,10 @@ campo-bravo-reposado-tequila-600ml,Campo Bravo Reposado Tequila 600ml,Tequila,"t
 campo-bravo-tequila-plata-1l,Campo Bravo Tequila Plata 1L,Tequila,"tequila, blanco",Campo Bravo,TRUE,51.89,https://www.liquorstore-online.com/product_images/p_256363.webp,5e5ff2099f996d7341425c51
 campo-bravo-tequila-plata-750ml,Campo Bravo Tequila Plata 750ml,Tequila,"tequila, blanco",Campo Bravo,TRUE,46.89,https://www.liquorstore-online.com/product_images/p_257065.webp,5e1cd7f497a819617eb3fa47
 campo-bravo-tequila-reposado-750ml,Campo Bravo Tequila Reposado 750ml,Tequila,"tequila, reposado",Campo Bravo,TRUE,46.89,https://www.liquorstore-online.com/product_images/p_185953.webp,601072690ca3ec34aa6fc13a
-cantera-negra-anejo-tequila-750ml,Cantera Negra Anejo Tequila 750ml,Tequila,"tequila, anejo",Cantera Negra,TRUE,89.99,https://www.liquorstore-online.com/product_images/p_188245.webp,5b0715acef454b4cef6a58e7
-cantera-negra-blanco-tequila-750ml,Cantera Negra Blanco Tequila 750ml,Tequila,"tequila, blanco",Cantera Negra,TRUE,57.89,https://www.liquorstore-online.com/product_images/p_188243.webp,5b070f4eef454b4cef6a001e
-cantera-negra-cafe-coffee-liqueur-750ml,Cantera Negra Cafe Coffee Liqueur 750ml,Tequila,tequila,Cantera Negra,TRUE,54.83,https://www.liquorstore-online.com/product_images/p_188244.webp,5d155d9b10c24f2607262da6
+cantera-negra-cafe-liqueur-750ml,Cantera Negra Cafe Liqueur 750ml,Tequila,tequila,Cantera Negra,TRUE,54.83,https://www.liquorstore-online.com/product_images/p_188244.webp,5d155d9b10c24f2607262da6
 cantera-negra-cafe-tequila-750-ml,Cantera Negra Cafe Tequila (750 ml),Tequila,tequila,Voodoo Teq.,TRUE,59.89,https://www.liquorstore-online.com/product_images/p_262666.webp,688852
 cantera-negra-reposado-tequila-750ml,Cantera Negra Reposado Tequila 750ml,Tequila,"tequila, reposado",Cantera Negra,TRUE,63.89,https://www.liquorstore-online.com/product_images/p_188247.webp,5b07152bef454b4cef6a5300
+cantera-negra-silver-tequila-750ml,Cantera Negra Silver Tequila 750ml,Tequila,"tequila, blanco",Cantera Negra,TRUE,57.89,https://www.liquorstore-online.com/product_images/p_188243.webp,5b070f4eef454b4cef6a001e
 casa-azul-anejo-tequila-750ml,Casa Azul Anejo Tequila 750ml,Tequila,"tequila, anejo",Casa Azul,TRUE,125.99,https://www.liquorstore-online.com/product_images/p_202149.webp,64527ae8ffdfd5642fdd8a6f
 casa-azul-organic-blanco-tequila-750ml,Casa Azul Organic Blanco Tequila 750ml,Tequila,"tequila, blanco",Casa Azul,TRUE,85.99,https://www.liquorstore-online.com/product_images/p_202129.webp,64527f5b4ff6a2401f9d1537
 casa-azul-organic-reposado-tequila-750ml,Casa Azul Organic Reposado Tequila 750ml,Tequila,"tequila, reposado",Casa Azul,TRUE,92.99,https://www.liquorstore-online.com/product_images/p_202126.webp,64527f5cefb55a76fbebe06f
@@ -197,9 +196,9 @@ casamigos-blanco-tequila-1l,Casamigos Blanco Tequila 1L,Tequila,"tequila, blanco
 casamigos-blanco-tequila-375ml,Casamigos Blanco Tequila 375ml,Tequila,"tequila, blanco",Casamigos,TRUE,51.89,https://www.liquorstore-online.com/product_images/p_256897.webp,619303e9f35188451421bd14
 casamigos-blanco-tequila-600ml,Casamigos Blanco Tequila 600ml,Tequila,"tequila, blanco",Casamigos,TRUE,86.99,https://www.liquorstore-online.com/product_images/p_258251.webp,6193039cf35188451421a87f
 casamigos-blanco-tequila-750ml,Casamigos Blanco Tequila 750ml,Tequila,"tequila, blanco",Casamigos,TRUE,64.89,https://www.liquorstore-online.com/product_images/p_177755.webp,61930353f35188451421934b
-casamigos-cristalino-reposado-tequila-1l,Casamigos Cristalino Reposado Tequila 1L,Tequila,"tequila, reposado",Casamigos,TRUE,107.99,https://www.liquorstore-online.com/product_images/p_256944.webp,647feb3fbaf89f27512e6ae9
 casamigos-cristalino-reposado-tequila-750ml,Casamigos Cristalino Reposado Tequila 750ml,Tequila,"tequila, reposado",Casamigos,TRUE,91.98,https://www.liquorstore-online.com/product_images/p_193946.webp,64663b5bab8e6e270f16a982
 casamigos-mezcal-joven-750ml,Casamigos Mezcal Joven 750ml,Tequila,"tequila, mezcal",Casamigos,TRUE,91.99,https://www.liquorstore-online.com/product_images/p_186194.webp,5ac9339b33e8896f12e2a283
+casamigos-reposado-cristalino-1l,Casamigos Reposado Cristalino 1L,Tequila,"tequila, reposado",Casamigos,TRUE,107.99,https://www.liquorstore-online.com/product_images/p_256944.webp,647feb3fbaf89f27512e6ae9
 casamigos-reposado-tequila-1.75l,Casamigos Reposado Tequila 1.75L,Tequila,"tequila, reposado",Casamigos,TRUE,126.99,https://www.liquorstore-online.com/product_images/p_177513.webp,59e678e02c4a9133688225ad
 casamigos-reposado-tequila-1l,Casamigos Reposado Tequila 1L,Tequila,"tequila, reposado",Casamigos,TRUE,97.99,https://www.liquorstore-online.com/product_images/p_184998.webp,619300a8f35188451420e880
 casamigos-reposado-tequila-375ml,Casamigos Reposado Tequila 375ml,Tequila,"tequila, reposado",Casamigos,TRUE,53.89,https://www.liquorstore-online.com/product_images/p_257209.webp,59323c03ff9afe27f00090f4
@@ -209,7 +208,6 @@ casamigos-tequila-reposado-750ml,Casamigos Tequila Reposado (750ml),Tequila,"teq
 casamigos-tequila-reposado-600ml,Casamigos Tequila Reposado 600ml,Tequila,"tequila, reposado",Casamigos,TRUE,113.99,https://www.liquorstore-online.com/product_images/p_257705.webp,5c5a4dbeb60519306ba42cd4
 casamigos-tequila-silver-1l,Casamigos Tequila Silver (1L),Tequila,"tequila, blanco",Milagro,TRUE,99.99,https://www.liquorstore-online.com/product_images/p_261796.webp,143131
 cascahuin-anejo-tequila-70cl-40-abv,Cascahuin - Anejo Tequila 70cl 40% ABV,Tequila,"tequila, anejo",Cascahuin,TRUE,195.99,https://www.liquorstore-online.com/product_images/p_220082.jpg,17658
-cascahuin-blanco-tequila-70cl-40-abv,Cascahuin - Blanco Tequila 70cl 40% ABV,Tequila,"tequila, blanco",Cascahuin,TRUE,178.99,https://www.liquorstore-online.com/product_images/p_188216.webp,17656
 cascahuin-plata-48-tequila-70cl-48-abv,Cascahuin - Plata 48 Tequila 70cl 48% ABV,Tequila,"tequila, blanco",Cascahuin,TRUE,195.99,https://www.liquorstore-online.com/product_images/p_220083.webp,17660
 cascahuin-reposado-tequila-70cl-40-abv,Cascahuin - Reposado Tequila 70cl 40% ABV,Tequila,"tequila, reposado",Cascahuin,TRUE,182.99,https://www.liquorstore-online.com/product_images/p_188217.webp,17657
 casino-azul-anejo-tequila-750ml,Casino Azul Anejo Tequila 750ml,Tequila,"tequila, anejo",Casino Azul,TRUE,112.99,https://www.liquorstore-online.com/product_images/p_229193.webp,57aa3d1169702d1fadea9a01
@@ -278,8 +276,8 @@ codigo-1530-reposado-tequila-750ml,Codigo 1530 Reposado Tequila 750ml,Tequila,"t
 codigo-1530-rosa-750ml,Codigo 1530 Rosa 750ml,Tequila,tequila,Codigo 1530,TRUE,87.99,https://www.liquorstore-online.com/product_images/p_185946.webp,62b3b7dd4d8ee778f42ba53a
 codigo-1530-rosa-tequila-750ml,Codigo 1530 Rosa Tequila 750ml,Tequila,tequila,Codigo 1530,TRUE,97.99,https://www.liquorstore-online.com/product_images/p_257825.webp,590bb69d4fca451943a25f17
 codigo-1530-tequila-blanco-still-strength-750ml,Codigo 1530 Tequila Blanco Still Strength 750ml,Tequila,"tequila, blanco",Codigo 1530,TRUE,121.99,https://www.liquorstore-online.com/product_images/p_258089.webp,631b6dbe8742d43c4f9c95f9
-codigo-1530-tequila-cristalino-reposado-750ml,Codigo 1530 Tequila Cristalino Reposado 750ml,Tequila,"tequila, reposado",Codigo 1530,TRUE,129.99,https://www.liquorstore-online.com/product_images/p_256856.webp,658db52fde797b68a4c983d9
 codigo-1530-tequila-reposado-750ml,Codigo 1530 Tequila Reposado (750ml),Tequila,"tequila, reposado",Codigo,TRUE,93.99,https://www.liquorstore-online.com/product_images/p_268594.webp,169097
+codigo-1530-tequila-reposado-cristalino-750ml,Codigo 1530 Tequila Reposado Cristalino 750ml,Tequila,"tequila, reposado",Codigo,TRUE,129.99,https://www.liquorstore-online.com/product_images/p_256856.webp,658db52fde797b68a4c983d9
 codigo-1530-tequila-rosa-blanco-1l,Codigo 1530 Tequila Rosa Blanco 1L,Tequila,"tequila, blanco",Codigo 1530,TRUE,108.99,https://www.liquorstore-online.com/product_images/p_202131.webp,5d79d207a922f11395a26276
 comisario-blanco-tequila-100-puro-de-agave-750ml,Comisario Blanco Tequila 100% Puro De Agave - (750ml),Tequila,"tequila, blanco",Partida Tequila,TRUE,74.89,https://www.liquorstore-online.com/product_images/p_262936.webp,01330000
 corazon-reposado-tequila-70cl-40-abv,Corazon - Reposado Tequila 70cl 40% ABV,Tequila,"tequila, reposado",Corazon,TRUE,139.99,https://www.liquorstore-online.com/product_images/p_228847.webp,21750
@@ -471,7 +469,7 @@ gran-centenario-plata-tequila-1.75l,Gran Centenario Plata Tequila 1.75L,Tequila,
 gran-centenario-plata-tequila-750ml,Gran Centenario Plata Tequila 750ml,Tequila,"tequila, blanco",Gran Centenario,TRUE,64.89,https://www.liquorstore-online.com/product_images/p_255908.webp,56caa6ca7562752ed5061500
 gran-centenario-reposado-tequila-1.75l,Gran Centenario Reposado Tequila 1.75L,Tequila,"tequila, reposado",Gran Centenario,TRUE,121.99,https://www.liquorstore-online.com/product_images/p_258177.webp,6220d57173f89075d52af894
 gran-centenario-reposado-tequila-750ml,Gran Centenario Reposado Tequila 750ml,Tequila,"tequila, reposado",Gran Centenario,TRUE,58.88,https://www.liquorstore-online.com/product_images/p_181157.webp,56f4716b69702d7cba9e1700
-gran-coramino-anejo-tequila-70cl-40-abv-kevin-hart,Gran Coramino - Anejo Tequila 70cl 40% ABV (Kevin Hart),Tequila,"tequila, anejo",Gran Coramino,TRUE,343.99,https://www.liquorstore-online.com/product_images/p_270766.webp,27146
+gran-coramino-anejo-tequila-70cl-40-abv-kevin-hart,Gran Coramino - Anejo Tequila 70cl 40% ABV (Kevin Hart),Tequila,"tequila, anejo",Gran Coramino,TRUE,362.99,https://www.liquorstore-online.com/product_images/p_270766.webp,27146
 gran-coramino-reposado-cristalino-tequila-75cl-40-abv-kevin-hart,Gran Coramino - Reposado Cristalino Tequila 75cl 40% ABV (Kevin Hart),Tequila,"tequila, reposado",Gran Coramino,TRUE,247.99,https://www.liquorstore-online.com/product_images/p_270519.webp,27144
 gran-coramino-reposado-tequila-75cl-40-abv-kevin-hart,Gran Coramino - Reposado Tequila 75cl 40% ABV (Kevin Hart),Tequila,"tequila, reposado",Gran Coramino,TRUE,214.99,https://www.liquorstore-online.com/product_images/p_270765.webp,27145
 gran-coramino-tequila-anejo-750ml,Gran Coramino Tequila Anejo 750ml,Tequila,"tequila, anejo",Gran Coramino Tequila,TRUE,93.99,https://www.liquorstore-online.com/product_images/p_184845.webp,622f8f17679c170bf123f224
@@ -654,6 +652,8 @@ montezuma-silver-tequila-1l,Montezuma Silver Tequila (1L),Tequila,"tequila, blan
 montezuma-silver-tequila-1l,Montezuma Silver Tequila 1L,Tequila,"tequila, blanco",Montezuma Silver,TRUE,36.88,https://www.liquorstore-online.com/product_images/p_181477.webp,56eba91669702d5654122c00
 nueveuno-tequila-anejo-organic-750ml,NueveUno Tequila Anejo Organic (750ml),Tequila,"tequila, anejo",Addition,TRUE,113.99,https://www.liquorstore-online.com/product_images/p_263330.webp,75220079
 nueveuno-tequila-reposado-artesanal-organic-750ml,NueveUno Tequila Reposado Artesanal Organic (750ml),Tequila,"tequila, reposado",Addition,TRUE,64.89,https://www.liquorstore-online.com/product_images/p_263329.webp,75220049
+ocho-anejo-agave-tequila-70cl-40-abv,Ocho - Anejo Agave Tequila 70cl 40% ABV,Tequila,"tequila, anejo",Ocho,TRUE,213.99,https://www.liquorstore-online.com/product_images/p_229168.webp,17983
+ocho-plata-agave-tequila-50cl-40-abv,Ocho - Plata Agave Tequila 50cl 40% ABV,Tequila,"tequila, blanco",Ocho,TRUE,132.99,https://www.liquorstore-online.com/product_images/p_187720.webp,13407
 ocho-reposado-agave-tequila-50cl-40-abv,Ocho - Reposado Agave Tequila 50cl 40% ABV,Tequila,"tequila, reposado",Ocho,TRUE,135.99,https://www.liquorstore-online.com/product_images/p_188530.jpg,13408
 ocho-tequila-reposado-750ml,Ocho Tequila Reposado (750ml),Tequila,"tequila, reposado",Ocho Tequila,TRUE,103.99,https://www.liquorstore-online.com/product_images/p_268229.webp,136507
 ocho-tequila-silver-750ml,Ocho Tequila Silver (750ml),Tequila,"tequila, blanco",Ocho Tequila,TRUE,89.99,https://www.liquorstore-online.com/product_images/p_261687.webp,134632
@@ -687,7 +687,7 @@ pasote-reposado-tequila-70cl-40-abv,Pasote - Reposado Tequila 70cl 40% ABV,Tequi
 pasote-anejo-tequila-750ml,Pasote Anejo Tequila 750ml,Tequila,"tequila, anejo",Pasote Anejo,TRUE,86.93,https://www.liquorstore-online.com/product_images/p_188627.webp,587d1181bfb2415bc500aafd
 pasote-blanco-750ml,Pasote Blanco 750ml,Tequila,"tequila, blanco",Pasote Blanco,TRUE,64.88,https://www.liquorstore-online.com/product_images/p_184432.webp,58efa9b84fca45252ebf7249
 pasote-tequila-reposado-750ml,Pasote Tequila Reposado 750ml,Tequila,"tequila, reposado",Pasote Tequila,TRUE,69.88,https://www.liquorstore-online.com/product_images/p_186593.webp,5765744669702d24bf929900
-patron-anejo-tequila-70cl-40-abv,Patron - Anejo Tequila 70cl 40% ABV,Tequila,"tequila, anejo",Patron,TRUE,205.99,https://www.liquorstore-online.com/product_images/p_187363.webp,17911
+patron-anejo-tequila-70cl-40-abv,Patron - Anejo Tequila 70cl 40% ABV,Tequila,"tequila, anejo",Patron,TRUE,201.99,https://www.liquorstore-online.com/product_images/p_187363.webp,17911
 patron-gran-patron-piedra-extra-anejo-tequila-70cl-40-abv,Patron - Gran Patron Piedra Extra Anejo Tequila 70cl 40% ABV,Tequila,"tequila, extra-anejo",Patron,TRUE,713.99,https://www.liquorstore-online.com/product_images/p_229216.webp,19890
 patron-patron-el-cielo-silver-tequila-70cl-40-abv,Patron - Patron El Cielo Silver Tequila 70cl 40% ABV,Tequila,"tequila, blanco",Patron,TRUE,362.99,https://www.liquorstore-online.com/product_images/p_229261.webp,21086
 patron-reposado-tequila-5cl-40-abv-miniature,Patron - Reposado Tequila 5cl 40% ABV Miniature,Tequila,"tequila, reposado",Patron,TRUE,106.99,https://www.liquorstore-online.com/product_images/p_187063.webp,17644
@@ -819,7 +819,7 @@ tequila-herradura-silver-750ml,Tequila Herradura Silver 750ml,Tequila,"tequila, 
 tequila-herradura-ultra-anejo-750ml,Tequila Herradura Ultra Anejo 750ml,Tequila,"tequila, anejo",Tequila Herradura,TRUE,96.98,https://www.liquorstore-online.com/product_images/p_177595.webp,5916215f4fca455bdb6286d1
 tequila-komos-anejo-cristalino-750ml,Tequila Komos Anejo Cristalino 750ml,Tequila,"tequila, anejo",Tequila Komos,TRUE,169.49,https://www.liquorstore-online.com/product_images/p_178188.webp,5fa6d3040f06a25a25b9999d
 tequila-komos-reposado-rosa-750ml,Tequila Komos Reposado Rosa 750ml,Tequila,"tequila, reposado",Tequila Komos,TRUE,149.49,https://www.liquorstore-online.com/product_images/p_252387.webp,6159962c3623a70ad65279da
-tequila-ocho-anejo-750ml,Tequila Ocho Anejo 750ml,Tequila,"tequila, anejo",Tequila,TRUE,100.99,https://www.liquorstore-online.com/product_images/p_271108.webp,6908e07b3d16c32ab13d0b2a
+tequila-ocho-anejo-750ml,Tequila Ocho Anejo 750ml,Tequila,"tequila, anejo",Tequila Ocho,TRUE,100.99,https://www.liquorstore-online.com/product_images/p_271108.webp,6908e07b3d16c32ab13d0b2a
 tequila-ocho-plata-750ml,Tequila Ocho Plata 750ml,Tequila,"tequila, blanco",Tequila Ocho,TRUE,70.88,https://www.liquorstore-online.com/product_images/p_211085.webp,570d7fc069702d1ad3816600
 tequila-ocho-reposado-750ml,Tequila Ocho Reposado 750ml,Tequila,"tequila, reposado",Tequila Ocho,TRUE,88.99,https://www.liquorstore-online.com/product_images/p_218133.webp,5847fe10bfb2412f94a26b03
 tequila-pueblo-viejo-reposado-750ml,Tequila Pueblo Viejo Reposado 750ml,Tequila,"tequila, reposado",Tequila Pueblo,TRUE,49.89,https://www.liquorstore-online.com/product_images/p_184142.webp,56c3378e69702d27ed280a00
@@ -830,12 +830,12 @@ tequila-rose-strawberry-cream-liqueur-5cl-x-2-15-abv-miniatures-shot-glasses-gif
 tequila-rose-strawberry-cream-1l,Tequila Rose Strawberry Cream 1L,Tequila,tequila,Tequila Rose,TRUE,59.88,https://www.liquorstore-online.com/product_images/p_184095.webp,56f5f24369702d7ba6971200
 teremana-anejo-small-batch-tequila-70cl-40-abv-dwayne-the-rock-johnson,Teremana - Anejo Small Batch Tequila 70cl 40% ABV (Dwayne 'The Rock' Johnson),Tequila,"tequila, anejo",Teremana,TRUE,196.99,https://www.liquorstore-online.com/product_images/p_230336.webp,21828
 teremana-reposado-small-batch-tequila-70cl-40-abv-dwayne-the-rock-johnson,Teremana - Reposado Small Batch Tequila 70cl 40% ABV (Dwayne 'The Rock' Johnson),Tequila,"tequila, reposado",Teremana,TRUE,188.99,https://www.liquorstore-online.com/product_images/p_228307.webp,21377
-teremana-anejo-1l,Teremana Anejo 1L,Tequila,"tequila, anejo",Teremana Tequila,TRUE,71.89,https://www.liquorstore-online.com/product_images/p_228544.webp,61bac657ae93901161e1e07e
+teremana-anejo-1l,Teremana Anejo 1L,Tequila,"tequila, anejo",Teremana,TRUE,71.89,https://www.liquorstore-online.com/product_images/p_228544.webp,61bac657ae93901161e1e07e
 teremana-anejo-tequila-375ml,Teremana Anejo Tequila 375ml,Tequila,"tequila, anejo",Teremana Tequila,TRUE,50.89,https://www.liquorstore-online.com/product_images/p_257973.webp,67e47b44b025510fb739bedd
 teremana-anejo-tequila-750ml,Teremana Anejo Tequila 750ml,Tequila,"tequila, anejo",Teremana,TRUE,61.89,https://www.liquorstore-online.com/product_images/p_188614.webp,6147f0fc7fc1bb10e964856a
 teremana-blanco-tequila-1.75l,Teremana Blanco Tequila 1.75L,Tequila,"tequila, blanco",Teremana Blanco,TRUE,93.99,https://www.liquorstore-online.com/product_images/p_229340.webp,6143c8bda220571bad15955c
 teremana-blanco-tequila-375ml,Teremana Blanco Tequila 375ml,Tequila,"tequila, blanco",Teremana,TRUE,42.89,https://www.liquorstore-online.com/product_images/p_202170.webp,5ea9c1293ca4db3a4c4d2ff5
-teremana-blanco-tequila-600ml,Teremana Blanco Tequila 600ml,Tequila,"tequila, blanco",Teremana,TRUE,73.89,https://www.liquorstore-online.com/product_images/p_257114.webp,66b1eb74b4f4f855acb4192d
+teremana-blanco-tequila-600ml,Teremana Blanco Tequila 600ml,Tequila,"tequila, blanco",Teremana Tequila,TRUE,73.89,https://www.liquorstore-online.com/product_images/p_257114.webp,66b1eb74b4f4f855acb4192d
 teremana-blanco-tequila-750ml,Teremana Blanco Tequila 750ml,Tequila,"tequila, blanco",Teremana,TRUE,59.89,https://www.liquorstore-online.com/product_images/p_176999.webp,5e696e9ce220be04a4e17255
 teremana-reposado-tequila-1.75l,Teremana Reposado Tequila 1.75L,Tequila,"tequila, reposado",Teremana Reposado,TRUE,93.99,https://www.liquorstore-online.com/product_images/p_227070.webp,6143c3efdd5acf220750598b
 teremana-reposado-tequila-1l,Teremana Reposado Tequila 1L,Tequila,"tequila, reposado",Teremana Reposado,TRUE,60.89,https://www.liquorstore-online.com/product_images/p_180792.webp,5e73cbd89f996d30e00df3b9
@@ -854,7 +854,6 @@ tierra-noble-reposado-tequila-70cl-40-abv,Tierra Noble - Reposado Tequila 70cl 4
 tierra-sagrada-anejo-tequila-750ml,Tierra Sagrada Anejo Tequila (750ml),Tequila,"tequila, anejo",Patron,TRUE,74.89,https://www.liquorstore-online.com/product_images/p_263960.webp,371061
 tijuana-oro-gold-tequila-1l,Tijuana Oro Gold Tequila 1L,Tequila,tequila,Tijuana Oro,TRUE,36.89,https://www.liquorstore-online.com/product_images/p_188762.webp,5c1179d904c84b57652731ed
 tijuana-silver-1.75l,Tijuana Silver 1.75L,Tequila,"tequila, blanco",Tijuana Silver,TRUE,46.89,https://www.liquorstore-online.com/product_images/p_184080.webp,5c115c2e7e25772500bf58ca
-tinner-bros-loc-cornish-agave-spirit-tequila-70cl-38-abv,"Tinner Bros - Loc Cornish"" Agave Spirit Tequila 70cl 38% ABV""",Tequila,tequila,Tinner Bros,TRUE,140.99,https://www.liquorstore-online.com/product_images/p_272134.webp,27308
 tortilla-gold-tequila-1l,Tortilla Gold Tequila 1L,Tequila,tequila,Tortilla Gold,TRUE,37.88,https://www.liquorstore-online.com/product_images/p_184761.webp,599c49d84bda77214d3082d9
 tres-generaciones-anejo-cristalino-750ml,Tres Generaciones Anejo Cristalino 750ml,Tequila,"tequila, anejo",Tres Generaciones,TRUE,107.99,https://www.liquorstore-online.com/product_images/p_258622.webp,61b36bd49fbb33667e1b4c19
 tres-mujeres-tequila-anfora-reposado-750ml,Tres Mujeres Tequila Anfora Reposado 750ml,Tequila,"tequila, reposado",Tres Mujeres,TRUE,74.87,https://www.liquorstore-online.com/product_images/p_252781.webp,5d0aa88af7b20653ea586a84
